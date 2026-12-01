@@ -14,7 +14,7 @@ An importable workflow for copying public original Mastodon posts to a configura
 
 ## Requirements
 
-Self-hosted n8n with built-in HTTP Request, Code, and Edit Image nodes, plus GraphicsMagick. The original template was previously tested with n8n 2.43.x. This generic edition has been checked for JSON structure, code syntax, and connections; a separate live import has not been tested.
+Self-hosted n8n with built-in HTTP Request, Code, and Edit Image nodes. The image node now uses Edit Image version 2: n8n 3.0 removed Edit Image versions 1 and 1.1, and version 2 no longer requires GraphicsMagick. Verified in production on n8n 3.4.1, where the image node was migrated from v1.1 to v2 (resize with JPEG conversion, onlyIfLarger). On older n8n 2.x versions below 1.81, keep the previous v1.1-based revision of this file instead.
 
 ## 1. Import and configure
 

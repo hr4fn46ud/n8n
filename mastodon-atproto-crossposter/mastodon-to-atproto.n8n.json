@@ -391,14 +391,13 @@
       "id": "a896e8ca-a129-4b34-a4a1-a966cb29993a",
       "name": "Compress image below 1 MB",
       "type": "n8n-nodes-base.editImage",
-      "typeVersion": 1.1,
+      "typeVersion": 2,
       "position": [
         2260,
         300
       ],
       "parameters": {
         "operation": "resize",
-        "dataPropertyName": "data",
         "width": "={{ $('Configuration').first().json.imageMaxDimension }}",
         "height": "={{ $('Configuration').first().json.imageMaxDimension }}",
         "resizeOption": "onlyIfLarger",
